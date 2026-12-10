@@ -1,0 +1,10 @@
+[project]
+name = "loading"
+version = "0.0.1"
+description = "Exercise 1 for 42 schools' Python Module 08"
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "numpy",
+	"pandas",
+	"matplotlib"
+]
